@@ -9,12 +9,15 @@ import SwiftUI
 
 @main
 struct CryptoNowApp: App {
-    let persistenceController = PersistenceController.shared
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
-                .environment(\.managedObjectContext, persistenceController.container.viewContext)
+            NavigationView {
+                HomeView()
+                    .toolbarVisibility(.hidden)
+            }
         }
     }
 }
+
+//CG-zfWYV8ycJqyH7ULnJorGT4Tj
